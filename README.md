@@ -1,3 +1,21 @@
+## Relation Ontology · Independent study guide
+
+[Open Relation Ontology in Thompson Axiomata WebVOWL](https://webvowl.thompsonaxiomata.com/#relation-ontology) · [Explore the Atlas record](https://thompsonaxiomata.com/atlas/record/ro/) · [Publisher resource](https://github.com/oborel/obo-relations)
+
+RO supplies relations for biological modeling. Check the domain and range before using a relation between two entities.
+
+```mermaid
+flowchart LR
+    A["Cell"] -->|"part of"| B["Tissue"]
+    B -->|"part of"| C["Organ"]
+```
+
+*Illustrative relationships in plain language. Consult the publisher for formal definitions and reuse terms.*
+
+This personal fork follows [oborel/obo-relations](https://github.com/oborel/obo-relations) at [`00baebc0ed`](https://github.com/oborel/obo-relations/commit/00baebc0ed7088d0b1e86f997f5d509fee048193). The diagram and links are independent additions by [Thompson Axiomata](https://thompsonaxiomata.com/atlas/).
+
+---
+
 [![DOI](https://zenodo.org/badge/13996/oborel/obo-relations.svg)](https://zenodo.org/badge/latestdoi/13996/oborel/obo-relations)
 [![Build Status](https://travis-ci.org/oborel/obo-relations.svg?branch=master)](https://travis-ci.org/oborel/obo-relations)
 
