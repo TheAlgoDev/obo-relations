@@ -1,6 +1,8 @@
 ## Relation Ontology · Independent study guide
 
-[Open Relation Ontology in Thompson Axiomata WebVOWL](https://webvowl.thompsonaxiomata.com/#relation-ontology) · [Explore the Atlas record](https://thompsonaxiomata.com/atlas/record/ro/) · [Publisher resource](https://github.com/oborel/obo-relations)
+[Explore Relation Ontology in WebVOWL](https://webvowl.thompsonaxiomata.com/#relation-ontology) · [Explore the Atlas record](https://thompsonaxiomata.com/atlas/record/ro/) · [Publisher resource](https://github.com/oborel/obo-relations)
+
+v2026-09-04 · 2026-09-07 · OBO Relations. Search the properties to inspect relation declarations and their domain and range. [Publisher download](https://raw.githubusercontent.com/oborel/obo-relations/v2026-09-04/ro.owl) Search the index by name or identifier. WebVOWL displays one neighborhood at a time.
 
 RO supplies relations for biological modeling. Check the domain and range before using a relation between two entities.
 
